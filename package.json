@@ -1,0 +1,16 @@
+{
+  "name": "supabase-node-week11",
+  "version": "1.0.0",
+  "description": "Week 11 practice: Supabase + Express students app with frontend, realtime and authentication",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0"
+  }
+}
